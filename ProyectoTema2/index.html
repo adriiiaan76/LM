@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pagina web de Adrian Murrieta Alarcon</title>
+</head>
+<body>
+    <h1>Adrian Murrieta Alarcon</h1>
+
+    <nav>
+        <ul>
+            <li><a href="#datos_personales">Datos personales</a></li>
+            <li><a href="/ProyectoTema2/aficiones.html">Aficiones</a></li>
+        </ul>
+    </nav>
+
+    
+        <section id = "datos_personales">
+            <h2>Datos personales</h2>
+            <table>
+
+                <thead>
+                    <tr>
+                        <th colspan = "2">Informacion personal</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td><strong>Nombre</strong></td>
+                        <td>Adrian</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Apeliidos</strong></td>
+                        <td>Murrieta Alarcon</td>
+                    </tr>
+                    <tr>
+                        <td><Strong>Telefono</Strong></td>
+                        <td>630794863</td>
+                    </tr>
+                    <tr>
+                        <td><Strong>Correo electronnico</Strong></td>
+                        <td>adrianmurrieta52@gmail.com</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <h2><strong>Ejercicio2</strong></h2>
+
+        <form action="#" method="post">
+            <fieldset>
+                <legend>Datos</legend>
+                <div>
+                    <label for="nombre">Nombre:</label>
+                    <input type="text" id="nombre" name="nombre" required>
+                </div>
+                 <div>
+                    <label for="Apeliidos">Apeliidos:</label>
+                    <input type="text" id="Apeliidos" name="Apeliidos" required>
+                </div>
+                 <div>
+                    <label for="Correo electronico">Correo electronico:</label>
+                    <input type="text" id="Correo electronico" name="Correo electronico" required>
+                </div>
+            </fieldset>
+            <fieldset>
+                <div>
+                    <label for="clientes">Numero de clientes:</label>
+                    <input type="number" id="clientes" name="clientes" min="1" max="5" value="2" required>
+                </div>
+                <div>
+            <label for="tipo_comida">Tipo de comida:</label>
+            <select id="tipo_comida" name="tipo_comida">
+                <option value="desayuno">Desayuno</option>
+                <option value="comida" selected>Comida</option>
+                <option value="cena">Cena</option>
+            </select>
+        </div>
+
+        <div>
+            <label for="fecha">Fecha de la reserva:</label>
+            <input type="date" id="fecha" name="fecha" required>
+        </div>
+
+        <div>
+            <label>Ubicación de la mesa:</label>
+            <label><input type="radio" name="ubicacion" value="terraza" checked> Zona terraza</label>
+            <label><input type="radio" name="ubicacion" value="interior"> Interior</label>
+        </div>
+
+        <div>
+            <label>Extras deseados:</label>
+            <label><input type="checkbox" name="extras" value="musica"> Música</label>
+            <label><input type="checkbox" name="extras" value="camarero"> Camarero personal </label>
+            <label><input type="checkbox" name="extras" value="barra_libre"> Barra libre</label>
+            <label><input type="checkbox" name="extras" value="otros"> Otros</label>
+        </div>
+
+        <div>
+            <label for="comentarios">Comentarios adicionales:</label>
+            <textarea id="comentarios" name="comentarios" rows="4"></textarea>
+        </div>
+    </fieldset>
+
+        <div>
+            <button type="reset">Limpiar formulario</button>
+            <button type="submit">Enviar reserva</button>
+        </div>
+      </form>
+
+
+
+        
+  
+    
+</body>
+</html>
